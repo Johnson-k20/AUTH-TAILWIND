@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<body class="min-h-screen flex flex-col bg-gradient-to-br from-gray-100 via-gray-50 to-gray-200 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white/80 backdrop-blur-lg shadow-sm p-4 flex justify-between items-center border-b">
+    <h1 class="text-xl font-semibold">Nexus AgriTech</h1>
+    
+    <a href="index.html" class="text-sm text-gray-600 hover:text-black">Register</a>
+    <a href="login.html" class="text-sm text-gray-600 hover:text-black">Login</a>
+    <a href="dashboard.html" class="text-sm text-gray-600 hover:text-black">Dashboard</a>
+  </nav>
+
+  <!-- Main -->
+  <main class="flex-grow flex items-center justify-center">
+    <div class="relative bg-white/90 backdrop-blur-xl p-8 rounded-3xl shadow-2xl w-full max-w-md border">
+
+      <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-400 rounded-full blur-3xl opacity-20"></div>
+
+      <h2 class="text-3xl font-bold mb-1">Create Account</h2>
+      <p class="text-sm text-gray-500 mb-6">Start your journey</p>
+      
+
+      <form class="space-y-4">
+
+        <input type="text" placeholder="Full Name"
+          class="w-full px-4 py-3 border border-gray-200 rounded-xl bg-gray-50 focus:bg-white focus:ring-2 focus:ring-blue-500 outline-none transition" />
+
+        <input type="email" placeholder="Email"
+          class="w-full px-4 py-3 border border-gray-200 rounded-xl bg-gray-50 focus:bg-white focus:ring-2 focus:ring-blue-500 outline-none transition" />
+
+        <select class="w-full px-4 py-3 border border-gray-200 rounded-xl bg-gray-50 focus:ring-2 focus:ring-blue-500">
+          <option>Select Role</option>
+           <option value="Data analyst">Data Analyst</option>
+          <option value="Project manager">Project Manager</option>
+          <option value="Marketing specialist">Marketing Specialist</option>
+          <option value="Sales associate">Sales Associate</option>
+          <option value="Finance analyst">Finance Analyst</option>
+          <option value="Hr specialist">HR Specialist</option>
+          <option value="Operations manager">Operations Manager</option>
+          <option value="Data Scientist">Data Scientist</option>
+          <option value="Product manager">Product Manager</option>
+          <option value="Software engineer">Software Engineer</option>
+        </select>
+
+        <input type="password" placeholder="Password"
+          class="w-full px-4 py-3 border border-gray-200 rounded-xl bg-gray-50 focus:bg-white focus:ring-2 focus:ring-blue-500 outline-none transition" />
+
+        <a href="dashboard.html"
+          class="block text-center w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-3 rounded-xl hover:opacity-90 transition">
+          Register
+        </a>
+
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white/70 backdrop-blur border-t text-center p-4 text-xs text-gray-500">
+    © 2026 Nexus AgriTech. All rights reserved.
+  </footer>
+
+
+</body>
+</html>
